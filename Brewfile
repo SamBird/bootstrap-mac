@@ -3,6 +3,7 @@ tap "homebrew/cask"
 tap "hashicorp/tap"
 
 brew "python"
+brew "pipx"
 brew "fzf"
 brew "kubernetes-cli"
 brew "kubectx"
