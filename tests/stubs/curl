@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Module: Stubbed curl for tests.
+set -euo pipefail
+
+# Stubbed curl for tests. Only logs usage; no network calls.
+echo "stub curl $*" >> "${HOME}/curl.log"
+# Mimic curl output for "-fsSL" usage
+exit 0

@@ -1,0 +1,12 @@
+# Logs
+install.log
+tests/test-local.log
+tests/test-list.log
+tests/test-check.log
+tests/test-uninstall.log
+
+# Generated test home
+/tests/test-home
+
+# macOS
+.DS_Store

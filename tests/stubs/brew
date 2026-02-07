@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Module: Stubbed brew for tests.
+set -euo pipefail
+
+# Stubbed Homebrew command for tests. Logs install calls to $HOME/brew.log.
+LOG="${HOME}/brew.log"
+mkdir -p "$(dirname "$LOG")"
+
+case "${1:-}" in
+  --prefix)
+    echo "/opt/homebrew"
+    exit 0
+    ;;
+  bundle)
+    shift
+    echo "bundle $*" >> "$LOG"
+    exit 0
+    ;;
+  list)
+    # Pretend nothing is installed so install commands are exercised.
+    exit 1
+    ;;
+  install)
+    shift
+    echo "install $*" >> "$LOG"
+    exit 0
+    ;;
+  *)
+    echo "$*" >> "$LOG"
+    exit 0
+    ;;
+esac
